@@ -43,6 +43,7 @@ public class JakartaRestTestHelpers {
      * stubbing, e.g., {@code when(...).thenReturn(toInboundResponse(...))}, without causing Mockito's
      * {@code UnfinishedStubbingException} from nested stubbing.
      */
+    @SuppressWarnings("DeprecatedIsStillUsed")
     @Deprecated(since = "3.2.0", forRemoval = true)
     public static Response toInboundResponse(Response outboundResponse) {
         var inboundResponse = spy(outboundResponse);
