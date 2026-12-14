@@ -27,6 +27,11 @@ updates:
       semver-major-days: 30
       exclude:
         - "org.kiwiproject:*"
+    ignore:
+      # Camel 4.24.0 requires Java 21, but kiwi-beta supports Java 17
+      - dependency-name: "org.apache.camel:*"
+        versions:
+          - ">= 4.24.0"
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
