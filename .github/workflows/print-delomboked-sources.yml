@@ -4,6 +4,9 @@ on:
   workflow_dispatch:
     # no inputs needed here
 
+permissions:
+  contents: read
+
 jobs:
   delombok-and-print:
     runs-on: ubuntu-latest
